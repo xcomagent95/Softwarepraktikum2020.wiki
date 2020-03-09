@@ -1,5 +1,10 @@
 Welcome to the softwarepraktikum2020 wiki!
 
 This is an enumeration of ideas:
+- starkregenereignisse
+- waldrodungen(Brände/Borkenkäfer)
+- Eisalter
+- Bodennutzung
+- Gletscherveränderung/Eisabschmelzung
 
 
