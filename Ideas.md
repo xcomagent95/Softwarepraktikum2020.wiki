@@ -7,5 +7,5 @@ This is an enumeration of ideas:
 - Eisalter
 - Bodennutzung
 - Gletscherveränderung/Eisabschmelzung
-
+- trockenperiode und folgenede wasserknappheit in stauseen oÄ
 
