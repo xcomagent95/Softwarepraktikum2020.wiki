@@ -10,4 +10,3 @@ TEAMARBEIT
 2.2 Algorythmus coden / Logik dahinter verstehen
 2.3 Durchschnitt von zwei Bildern unterschiedlicher Lichtpolarisierungen
 3. Wie Bild in Array??
-4. 
