@@ -1,5 +1,7 @@
-TEAMARBEIT steht bei uns unter dem Motto:
-T oll
-E in
-A nderer
-M achts
+TEAMARBEIT 
+
+**Erstes Stand-Up**
+- Müritzsee als Datensatzbeispiel (wolkenfrei) 
+           - ID rumschicken
+- ein Mavenprojekt erstellen
+- 
