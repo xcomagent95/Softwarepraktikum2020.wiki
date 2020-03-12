@@ -28,6 +28,9 @@ soll geladen werden und die einzelnen Farbwerte in einen Array eingefügt werden
 1. Für das Herunterladen von XML-Dateien mit den Datensätzen, damit die Arbeit mit den Daten über die Konsole erfolgen kann.
 2. Herunterladen der Datensätze als zip-Datei
 
+- Koordinaten ausgehend von Pixel
+1. Ermittlung der Koordinaten eines Pixels zur Bestimmung der genauen Lage dieser, damit zwei verschiedene Bilder der Satelliten georeferenziert übereinander gelegt werden können.
+
 -	Glätten und Einfärben in S/W (vorher Grautöne)
 1. Das glätten entfernt aus der nahen Umgebung farbliche Ausreißerpixel, indem jeweils der 
 der Mittelwert der acht umgebenden und dem Pixel selbst als neuer Farbwert für jedes Pixel genommen
@@ -45,4 +48,6 @@ wird jeder angrenzende schwarze Pixel besucht und gezählt. Die Anzahl der Pixel
 
 -	Durch Pixelanzahl berechnen der Fläche
 1. Ein Pixel der verwendeten Bilddaten entspricht einer Fläche von 25qm (5m x 5m). Davon ausgehend wird mit der Anzahlt der Pixel die Fläche des/der Sees/n ermittelt.  
+
+
 
