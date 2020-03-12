@@ -36,3 +36,4 @@ werden und nur die dann schwarzen Wasserflächen bestehen bleiben.
 1. Es wird ein Wert aus dem Array übergeben, der innerhalb des Sees liegt, also den Wert 255. Ausgehend von diesem Wert 
 wird jeder angrenzende schwarze Pixel besucht und gezählt. Die Anzahl der Pixel wird zurück gegeben und es kann die Fläche des Wasserkörpers berechnet werden.
 -	Durch Pixelanzahl berechnen der Fläche
+1. Ein Pixel der verwendeten Bilddaten entspricht einer Fläche von 25qm (5m x 5m). Davon ausgehend wird mit der Anzahlt der Pixel die Fläche des/der Sees/n ermittelt.  
