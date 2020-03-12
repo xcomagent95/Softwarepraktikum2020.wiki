@@ -32,4 +32,6 @@ Schwellenwert des Grautons (aktuell 150). Damit sollen irrelevante Schattierunge
 werden und nur die dann schwarzen Wasserflächen bestehen bleiben.
 -	Erkennen des Sees und Auswahl eines Punktes aus dem See
 -	Flood/Seed-and-grow zum Zählen aller Pixel innerhalb des Sees
+1. Es wird ein Wert aud dem Array übergeben, der innerhalb des Sees liegt, also den Wert 255. Ausgehend von diesem Wert 
+wird jeder angrenzende schwarze Pixel besucht und gezählt. Die Anzahl der Pixel wird zurück gegeben und es kann die Fläche des Wasserkörpers berechnet werden.
 -	Durch Pixelanzahl berechnen der Fläche
