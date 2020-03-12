@@ -21,8 +21,8 @@ Ideen zur Verarbeitung der Sentinel-1 Satellitendaten
 
 **Umsetzung**
 -	Laden der Datei in Programm
-		_Die Datei (https://scihub.copernicus.eu/dhus/odata/v1/Products('03db4191-12b0-4802-9df5-192d5562a478')/$value)
-		 soll geladen werden und die einzelnen Farbwerte in einen Array eingefügt werden
+_Die Datei (https://scihub.copernicus.eu/dhus/odata/v1/Products('03db4191-12b0-4802-9df5-192d5562a478')/$value)
+soll geladen werden und die einzelnen Farbwerte in einen Array eingefügt werden
 		_
 -	Glätten und Einfärben in S/W (vorher Grautöne)
 		_Das glätten entfernt aus der nahen Umgebung farbliche Ausreißerpixel, indem jeweils der 
