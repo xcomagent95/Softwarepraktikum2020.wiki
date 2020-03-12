@@ -12,14 +12,14 @@ Ideen zur Verarbeitung der Sentinel-1 Satellitendaten
 -	Trockenperiode und folgenede Wasserknappheit in Stauseen o.Ä.
 
 
-Ziel
+**Ziel**
 -	Ziel ist das Schreiben eines Programmes mit Java, dass Satellitenbilddaten des Sentinel-1 der ESA verarbeitet
 	Das Programm soll, ausgehend von zwei zeitversetzt aufgenommenen Bildern des gleichen Gebietes, 
 	auf zwei Bildern die selbe Wasserfläche erkennen. Von diesen soll die Fläche bestimmt und verglichen werden.
 	Mithilfe des Programmes sollen saisonale Wasserstandsdifferenzen oder lang- bzw. mittelfristige Wachstums- und
 	Schrumpfungstendenzen erkannt werden können.
 
-Umsetzung
+**Umsetzung**
 -	Laden der Datei in Programm
 		_Die Datei (https://scihub.copernicus.eu/dhus/odata/v1/Products('03db4191-12b0-4802-9df5-192d5562a478')/$value)
 		 soll geladen werden und die einzelnen Farbwerte in einen Array eingefügt werden
