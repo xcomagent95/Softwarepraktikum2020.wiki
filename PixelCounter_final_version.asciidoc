@@ -3,7 +3,7 @@ package org.OTI.Softwarepraktikum2020;
 /**
  * author: OTI2020 && heilandoo
  * title: SoPraTestBand 
- * aim: testing and implementaion of foodfill algorithem to detect connected areas of same color
+ * aim: testing and implementaion of floodfill-similar algorithem to detect connected areas of same color
  * date: 11.03.2020; 11:20 am 
  **/
 
