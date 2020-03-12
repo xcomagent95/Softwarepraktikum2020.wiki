@@ -2,7 +2,7 @@ Erkennen Flächenberechnung von Oberflächenwassern
 
 
 Ideen zur Verarbeitung der Sentinel-1 Satellitendaten
--	**Berechnung der Wasseroberfläche eines Sees*
+-	**Berechnung der Wasseroberfläche eines Sees**
 -	Starkregenereignisse
 -	Fluten / Ebbe&Flut
 -	Schrumpfung von Waldflächen (Brände/Borkenkäfer)
